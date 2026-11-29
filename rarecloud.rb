@@ -5,12 +5,12 @@
 class Rarecloud < Formula
   desc "RareCloud CLI - manage servers, clusters, billing and account."
   homepage "https://rarecloud.io"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.8.0/rarecloud_0.8.0_darwin_amd64.tar.gz"
-      sha256 "51f01904a89dd1dece95405cc03efd0211cb8a9306ccdcf9f21f17045552147c"
+      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.9.0/rarecloud_0.9.0_darwin_amd64.tar.gz"
+      sha256 "3cc8ab8e4ab5a515d9c5cf9026042c3dde22ed7a02db8381d75e3b4fd44bac9d"
 
       define_method(:install) do
         bin.install "rarecloud"
@@ -19,8 +19,8 @@ class Rarecloud < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.8.0/rarecloud_0.8.0_darwin_arm64.tar.gz"
-      sha256 "a75158881990fdac224db369d84b10bfa2f45f2b82ab7738bab0cc9422289deb"
+      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.9.0/rarecloud_0.9.0_darwin_arm64.tar.gz"
+      sha256 "cd8ed0d0e7e74cc33945fe3a22b16ee2a15456b9ae2c1288830f5035ebdc0f0a"
 
       define_method(:install) do
         bin.install "rarecloud"
@@ -32,8 +32,8 @@ class Rarecloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.8.0/rarecloud_0.8.0_linux_amd64.tar.gz"
-      sha256 "7c67ac4e14daeeadfcc296be4c75123bbe782921889c82dbc20ad2928014c563"
+      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.9.0/rarecloud_0.9.0_linux_amd64.tar.gz"
+      sha256 "742ac07ca1cfd92389d1cfcd95384cef4c362483bb4e7c08b2255388c5807c17"
       define_method(:install) do
         bin.install "rarecloud"
         bin.install_symlink "rarecloud" => "rcloud"
@@ -41,8 +41,8 @@ class Rarecloud < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.8.0/rarecloud_0.8.0_linux_arm64.tar.gz"
-      sha256 "cc211e9bde909a66e5b4d5bb8941dd925e05b9c7e093a277dc24142d11d61167"
+      url "https://github.com/RareCloudio/rarecloud-cli/releases/download/v0.9.0/rarecloud_0.9.0_linux_arm64.tar.gz"
+      sha256 "ee9e32538ca1bb9900ef3092e38a6714f49556daace618c1c4f419c9b8a602fd"
       define_method(:install) do
         bin.install "rarecloud"
         bin.install_symlink "rarecloud" => "rcloud"
